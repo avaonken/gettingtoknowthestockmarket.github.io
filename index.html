@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>App</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <<!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Familiar With the Stock Market</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #d3d3d3;
+        color: #000;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: Verdana, Arial, sans-serif;
+      }
+
+      header {
+        background: #5c5c5c;
+        color: #000;
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 2em;
+      }
+
+      header p {
+        font-size: 1.1em;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-bottom: 30px;
+      }
+
+      nav a {
+        color: #000;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1em;
+      }
+
+      nav a:hover {
+        color: #555;
+      }
+
+      section {
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: auto;
+      }
+
+      p,
+      li,
+      td {
+        color: #333;
+      }
+
+      button {
+        background: #000;
+        color: #d3d3d3;
+        border: none;
+        padding: 12px 25px;
+        cursor: pointer;
+        font-weight: bold;
+        border-radius: 5px;
+        margin-top: 10px;
+      }
+
+      button:hover {
+        background: #333;
+      }
+
+      .tool,
+      .portfolio-card {
+        background: #e0e0e0;
+        color: #000;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 8px;
+        box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+      }
+
+      input[type="number"],
+      input[type="text"] {
+        padding: 6px;
+        margin-right: 10px;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        width: 80px;
+      }
+
+      a {
+        color: #000;
+      }
+
+      a:hover {
+        color: #555;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      th,
+      td {
+        text-align: left;
+        padding: 8px;
+        border-bottom: 1px solid #ccc;
+      }
+
+      th {
+        color: #000;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>Getting Familiar With the Stock Market</h1>
+      <p>Learn what it means to be a part of the market, how to invest, and track your stocks.</p>
+    </header>
+
+    <nav>
+      <a href="#what-are-stocks">What Are Stocks?</a>
+      <a href="#how-to">How To</a>
+      <a href="#vocab">Vocab</a> <!-- New link added -->
+      <a href="#tools">Tools</a>
+      <a href="#resources">Other Resources</a>
+    </nav>
+
+    <section id="what-are-stocks">
+      <h2>What Are Stocks?</h2>
+
+      <p>A stock represents a share of ownership in a company. Imagine the company is a whole pizza, and instead of owning the entire pizza, it’s cut into slices that people can buy. If you buy a slice, you own a piece of the company. A piece of a company's stock is called shares. You can buy as many or as few shares as you want.</p>
+
+      <p>The reason people buy stocks is to make a profit. When looking at a stock, you have three options: buy, sell, or short the stock. Stock prices constantly fluctuate—they can increase or decrease in minutes.</p>
+
+      <p>If you buy a stock, you expect its value to increase. For example, if you buy the stock at $60 and it rises to $75, you make $15. The risk is that the stock could decrease instead. To reduce risk, research the stock thoroughly. Very rarely, small stocks can boom like early Facebook.</p>
+
+      <!-- Collapsible 1: Buying – Timing and Pricing -->
+      <button class="collapsible">Buying – Timing and Pricing</button>
+      <div class="content">
+        <h4>Timing</h4>
+        <p><strong>Day Order:</strong> You select the price to buy the stock. If by the end of the trading day the stock isn’t available at that price or better, the order cancels completely. Example: you want a pizza slice for $4, but it costs $5 today. You wait until the end of the day; if the price never drops, you walk away.</p>
+
+        <p><strong>Good Till Canceled (GTC):</strong> The order remains active until filled or you cancel it, even if that takes days or weeks. Example: leave a “sticky note” to buy a slice for $4 whenever available, and it waits until the price matches or you cancel.</p>
+
+        <h4>Pricing</h4>
+        <p><strong>Market Order:</strong> Buy at the currently available price. Like saying, “I’ll take a pizza slice at whatever price it’s selling for right now.”</p>
+
+        <p><strong>Limit Order:</strong> Set the maximum price you’re willing to pay. Example: “I’ll buy this slice only if it costs $3 or less.”</p>
+      </div>
+
+      <!-- Collapsible 2: Selling -->
+      <button class="collapsible">Selling</button>
+      <div class="content">
+        <p>Selling uses the same options as buying: Day Order, GTC, Market Order, or Limit Order. The difference is you are selling your shares instead of buying them, usually because you no longer want the stock or want to take profit.</p>
+      </div>
+
+      <!-- Collapsible 3: Shorting -->
+      <button class="collapsible">Shorting</button>
+      <div class="content">
+        <p>Shorting predicts that a stock’s price will go down. This is very risky because losses can be unlimited. You ‘borrow’ shares from other owners and sell them at the current price. Later, you must buy back the shares and return them. If the price drops, you profit. If it rises, you lose money.</p>
+
+        <p>Example: You borrow a pizza slice, sell it at the current price, then later buy it back to return it. If you buy it back cheaper, you make money; if more expensive, you lose money. The risk is that stock prices can rise infinitely, but the stock can only fall to $0.</p>
+      </div>
+    </section>
+
+    <section id="how-to">
+      <h2>How To</h2>
+      <p>Here are step-by-step instructions on how to invest in a stock.</p>
+
+      <h3>Step 1: Download an Investment App</h3>
+      <p>Download the Fidelity or Vanguard app and create an brokerage account. There are other apps for purchasing stocks, but these are the most commonly used ones. If you are a minor, you can use youth investment apps like Fidelity Youth, which allow you to invest with your own money but require parental oversight (your guardians can access and consent to your account, and your parents also need a Fidelity account). Keep in mind that the app will ask for your social security number and bank information, since you will be buying stocks using money directly from your bank account.</p>
+
+      <h3>Step 2: Choose a Stock</h3>
+      <p>Decide how much money you are willing to invest and pick a stock you are interested in. These could be companies you use daily or read about. Remember to do your research if investing in an individual company. For beginners, low-risk index funds or ETFs, like the S&P 500, are good starting investments.</p>
+
+      <h3>Step 3: Place Your Order</h3>
+      <p>Decide how you would like to place your order: Day Order or Good Till Canceled (GTC) Order, and whether you would like a Market Order or Limit Order.</p>
+
+      <h3>Step 4: Manage Your Portfolio</h3>
+      <p>Once you purchase the stock, congratulations! You now have a stock market portfolio. Keep in mind that diversification is recommended to reduce risk. Investing all your money in one company is high-risk, high-reward. To reduce risk, invest in multiple stocks. You don’t need to place multiple orders for individual stocks—you can place a single order into an index fund or ETF, which automatically diversifies your investment across multiple companies.</p>
+    </section>
+
+    <section id="vocab">
+      <h2>Vocab</h2>
+      <p>Here are some key stock market terms and their definitions to help you understand investing better.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Term</th>
+            <th>Definition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Stock</td>
+            <td>A share of ownership in a company.</td>
+          </tr>
+          <tr>
+            <td>Dividend</td>
+            <td>Company profit paid to shareholders.</td>
+          </tr>
+          <tr>
+            <td>Go Long</td>
+            <td>Buying a stock expecting its price to rise.</td>
+          </tr>
+          <tr>
+            <td>Shorting a Stock</td>
+            <td>Selling borrowed shares expecting the price to fall.</td>
+          </tr>
+          <tr>
+            <td>Stock Exchange</td>
+            <td>A marketplace where stocks are traded.</td>
+          </tr>
+          <tr>
+            <td>Volatility</td>
+            <td>How much a stock’s price moves up or down.</td>
+          </tr>
+          <tr>
+            <td>Diversification</td>
+            <td>Spreading investments across different assets to reduce risk.</td>
+          </tr>
+          <tr>
+            <td>Bull Market</td>
+            <td>A market where prices are rising over time.</td>
+          </tr>
+          <tr>
+            <td>Bear Market</td>
+            <td>A market where prices are falling.</td>
+          </tr>
+          <tr>
+            <td>Market Capitalization</td>
+            <td>The total value of a company’s outstanding shares.</td>
+          </tr>
+          <tr>
+            <td>IPO</td>
+            <td>Initial Public Offering - the first time a company offers shares to the public.</td>
+          </tr>
+          <tr>
+            <td>Brokerage</td>
+            <td>A trading platform or firm that executes trades.</td>
+          </tr>
+          <tr>
+            <td>Supply and Demand</td>
+            <td>The primary factor that affects stock prices.</td>
+          </tr>
+          <tr>
+            <td>Investment Risk</td>
+            <td>The possibility of losing money on an investment.</td>
+          </tr>
+          <tr>
+            <td>Portfolio</td>
+            <td>A collection of investments.</td>
+          </tr>
+          <tr>
+            <td>Liquidity</td>
+            <td>How easily an asset can be converted into cash.</td>
+          </tr>
+          <tr>
+            <td>Index Fund</td>
+            <td>A fund that tracks a specific market index.</td>
+          </tr>
+          <tr>
+            <td>ETF</td>
+            <td>Exchange Traded Fund - a fund that trades like a stock and represents multiple assets.</td>
+          </tr>
+          <tr>
+            <td>Limit Order</td>
+            <td>Buy or sell at a specific price.</td>
+          </tr>
+          <tr>
+            <td>Market Order</td>
+            <td>Buy or sell immediately at the current price.</td>
+          </tr>
+          <tr>
+            <td>Mutual Fund</td>
+            <td>A pool of money from many investors managed to invest in securities.</td>
+          </tr>
+          <tr>
+            <td>Recession</td>
+            <td>An economic slowdown.</td>
+          </tr>
+          <tr>
+            <td>Net Worth</td>
+            <td>Your total assets minus liabilities.</td>
+          </tr>
+          <tr>
+            <td>Investing</td>
+            <td>Growing money over time by putting it into stocks, funds, or other assets.</td>
+          </tr>
+          <tr>
+            <td>S&P 500</td>
+            <td>An index of the 500 largest publicly traded U.S. companies.</td>
+          </tr>
+          <tr>
+            <td>Bull</td>
+            <td>An investor who expects prices to rise.</td>
+          </tr>
+          <tr>
+            <td>Bear</td>
+            <td>An investor who expects prices to fall.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="tools">
+      <h2>Tools</h2>
+
+      <div class="portfolio-card">
+        <h3>Virtual Portfolio</h3>
+        <p>Track fake investments with $10,000 starting cash!</p>
+        <p>Cash: $<span id="cash">10000</span></p>
+        <label>Stock Name: <input type="text" id="stockName" placeholder="AAPL"></label>
+        <label>Price: $<input type="number" id="stockPrice" placeholder="100"></label>
+        <label>Quantity: <input type="number" id="stockQty" placeholder="1"></label><br>
+        <button onclick="buyStock()">Buy</button>
+        <button onclick="sellStock()">Sell</button>
+        <button onclick="shortStock()">Short</button>
+        <button onclick="coverShort()">Cover Short</button>
+
+        <h4>Portfolio</h4>
+        <table id="portfolioTable">
+          <thead>
+            <tr>
+              <th>Stock</th>
+              <th>Price</th>
+              <th>Quantity</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+
+        <h4>Short Positions</h4>
+        <table id="shortTable">
+          <thead>
+            <tr>
+              <th>Stock</th>
+              <th>Short Price</th>
+              <th>Quantity</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="tool" id="interactiveQuiz">
+        <h3>Test Your Knowledge!</h3>
+        <div id="quizQuestion" style="font-weight:bold; margin-bottom:15px;"></div>
+        <div id="quizOptions"></div>
+        <p id="quizFeedback" style="margin-top:10px; font-weight:bold;"></p>
+        <p id="quizScore" style="margin-top:15px; font-weight:bold;"></p>
+      </div>
+
+    </section>
+
+    <section id="resources">
+      <h2>Other Resources</h2>
+      <ul>
+        <li><a href="https://www.tradingview.com/" target="_blank">TradingView</a></li>
+        <li><a href="https://www.marketwatch.com/game/" target="_blank">MarketWatch Virtual Stock Exchange</a></li>
+        <li><a href="https://www.cnbc.com/finance/" target="_blank">CNBC News - Finance</a></li>
+      </ul>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+
+  </html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

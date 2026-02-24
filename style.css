@@ -1,0 +1,42 @@
+.collapsible {
+  background-color: #000000;
+  color: #d3d3d3;
+  cursor: pointer;
+  padding: 12px 20px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 1em;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+  position: relative;
+}
+
+.collapsible:hover {
+  background-color: #333333;
+}
+
+.collapsible::after {
+  content: "+";
+  color: #d3d3d3;
+  font-weight: bold;
+  float: right;
+  margin-left: 5px;
+}
+
+.collapsible.active::after {
+  content: "–";
+}
+
+.content {
+  padding: 0 18px;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+  background-color: #e0e0e0;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
